@@ -4,5 +4,5 @@ import App from './App'
 
 test('renders app heading', () => {
   render(<App />)
-  expect(screen.getByText(/Convert photos into a polished PDF/i)).toBeTruthy()
+  expect(screen.getByText(/Convert Images to PDF Instantly/i)).toBeTruthy()
 })

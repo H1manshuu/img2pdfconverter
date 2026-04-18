@@ -295,8 +295,8 @@ function App() {
       <header className="topbar">
         <div>
           <p className="eyebrow">Image to PDF</p>
-          <h1>Convert photos into a polished PDF</h1>
-          <p className="tagline">Upload your images, reorder pages, and download one clean document.</p>
+          <h1>Convert Images to PDF Instantly — Free, No Upload, 100% Private</h1>
+          <p className="tagline">Works in your browser. No files leave your device.</p>
         </div>
         <button className="theme-toggle" onClick={() => setIsDarkMode((mode) => !mode)}>
           {isDarkMode ? 'Switch to Light' : 'Switch to Dark'}
